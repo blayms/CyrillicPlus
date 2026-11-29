@@ -35,10 +35,6 @@ In your terminal, launch **BALDI.exe** with the `--tbbcyrp-debug` flag:
 
 and then **press F8** in game to open a glyph debug window!
 
-## Source Code
-
-The GitHub repository is currently private because it hasn't been fully set up yet.
-
 <details>
   <summary><h2><b>Languages supported</b></h2></summary>
 
