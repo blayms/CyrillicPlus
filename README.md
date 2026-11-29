@@ -31,7 +31,6 @@ In your terminal, launch **BALDI.exe** with the `--tbbcyrp-debug` flag:
 
 ```
 "D:\SteamLibrary\steamapps\common\Baldi's Basics Plus\BALDI.exe" --tbbcyrp-debug
-
 ```
 
 and then **press F8** in game to open a glyph debug window!
